@@ -1,0 +1,21 @@
+﻿Order_ID,Date,Customer Name,Gender,Age,State,Product,Category,Quantity,Unit Price,Total_Amount,Payment Method
+1001,12/01/2025,Ali Musa,M,25,Kaduna,Laptop,Electronics,1,350000,350000,Cash
+1002,13-01-2025,Aisha Bello,Female,  30 ,kano,Phone,Electronics,2,150000,300000,card
+1003,14/01/25,John Okafor,male,twenty eight,Lagos,Headphones,Electronics,3,20000,60000,Transfer
+1004,15/01/2025,,F,22,Abuja,TV,Electronics,1,250000,250000,Cash
+1005,16/01/2025,Mary James,Female,27,Port Harcourt,Fridge,Electronics,1, 450000 ,450000,
+1006,17/01/2025,Ahmed Ali,M,35,KADUNA,Laptop,Electronic,2,350000,700000,Cash
+1007,18/01/2025,Grace Obi,F,29,Enugu,Phone,Electronics,-1,150000,-150000,Card
+1008,19/01/2025,David Kim,M, ,Abuja,Tablet,Electronics,2,,400000,Transfer
+1009,20/01/2025, Fatima Yusuf ,F,31,Kano,Phone,Electronics,2,150000, 300000 ,cash
+1010,21/01/2025,Peter Obi,Male,40,Lagos,Laptop,Electronics,1,350000,35000,Card
+1011,22/01/2025,Sarah Ahmed,F,26,Kaduna,Headphones,Electronics,5,20000,100000,Cash
+1012,23/01/2025,James Bond,M,38,Abuja,TV,Electronics,1,250000,250000,Transfer
+1013,24/01/2025,Janet Cole,Female,29,Enugu,Phone,Electronics,2,150000,300000,Card
+1014,25/01/2025,Ali Musa,M,25,Kaduna,Laptop,Electronics,1,350000,350000,Cash
+1015,26/01/2025,Chinedu Okeke,M,45,Lagos,Fridge,Electronics,1,450000,450000,Transfer
+1016,27/01/2025,Aisha Bello,F,30,Kano,Phone,Electronics,2,150000,Three Hundred Thousand,Card
+1017,28/01/2025,Grace Obi,F,29,Enugu,Phone,Electronics,2,150000,300000,Card
+1018,29/01/2025,,Male,33,Kaduna,TV,Electronics,1,250000,250000,Cash
+1019,30/01/2025,Mary James,Female,27,Port Harcourt,Fridge,Electronics,1,450000,450000,Cash
+1020,31/01/2025,Ahmed Ali,M,35,Kaduna,Laptop,Electronics,2,350000,700000,Cash
